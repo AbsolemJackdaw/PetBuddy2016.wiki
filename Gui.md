@@ -1,0 +1,38 @@
+#What my Buddy can do
+
+In the beginning, not much. He'll follow you around, a bit lost.  
+
+Give him a chest however, and you'll find him wanting to keep some stuff for you !
+
+Pet your Buddy (right click him) and see what he has got in store for you :  
+
+![](http://i.imgur.com/ssFiEAV.png)  
+
+### Your buddy can store up to 12 items for you !  
+He keeps them in the chest you gave him !  
+He can't hold a lot hough... he's but a Tiny Buddy !  
+![](http://i.imgur.com/WY5XTvZ.png)  
+
+### You could also equip him with a piece of armour, or a weapon !
+He has a tiny body, so only a helmet would fit...  
+And he wont accept anything other then swords... what a picky buddy you got !  
+
+![](http://i.imgur.com/X2jEc5i.png)  
+
+If you give him a sword, he'll fight of mobs together with you.  
+Go get him pal !!  
+![](http://i.imgur.com/11ZRzjT.png)  
+
+Must your buddy be weary from combat ...
+### Heal your Pet Buddy !
+Your Pet Buddy might be picky when it comes to swords and carrying items...  
+But not when it comes to food ! He'll eat about everything you can eat as well !  
+
+![](http://i.imgur.com/m8U1IEK.png)  
+![](http://i.imgur.com/Cp90zSS.png)  
+![](http://i.imgur.com/WVF9uZP.png)  
+
+
+### One last thing...
+As you might have noticed, there's one last slot left, under the Helmet and Sword slot ...
+[How to change your buddy's appearance](https://github.com/ArtixAllMighty/PetBuddy2016/wiki/Appearance)
