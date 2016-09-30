@@ -32,7 +32,12 @@ But not when it comes to food ! He'll eat about everything you can eat as well !
 ![](http://i.imgur.com/Cp90zSS.png)  
 ![](http://i.imgur.com/WVF9uZP.png)  
 
+### My Buddy died in combat !
+If your buddy happens to die, fear not. He'll be back !  
+It takes a buddy from ___5 to 15 minutes___ tops to respawn at your feet.  
+Be carefull of your pal, he'll need you as much as you need him !  
+
 
 ### One last thing...
-As you might have noticed, there's one last slot left, under the Helmet and Sword slot ...
+As you might have noticed, there's one last slot left, under the Helmet and Sword slot ...  
 [How to change your buddy's appearance](https://github.com/ArtixAllMighty/PetBuddy2016/wiki/Appearance)
