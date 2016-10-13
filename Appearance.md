@@ -51,3 +51,9 @@ _(note : current list is for pre-release. more soon !)_
 Special : 
 * Friend : a named name tag. 
       Your tiny you will get the skin from the player's name ! 
+
+## Model Complications
+Since minecraft 1.8, the Alex skin and player model was introduced, having slightly smaller arms then her male counterpart steve.  
+For some internal code reason, this defaults to either one or the other, as long as the info cannot be retrieved from the internet. sadly enough, there seems to be no way of getting that information after the game has started.  
+To fix this when giving your buddy another skin, a small button will appear in the bottom of your gui, enabling you to toggle between alex and steve models accordingly.  
+![](http://i.imgur.com/JEJcWmd.png)
