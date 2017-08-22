@@ -47,6 +47,10 @@ _(note : current list is for pre-release. more soon !)_
 * Silverfish : stone brick
 * Witch : any potion
 * Zombie Pigman : nether warth
+* Guardian : prismarine shard
+* Llama : carpet
+* Parrot : any seeds
+* Shulker : chorus fruit
 
 Special : 
 * Friend : a named name tag. 
