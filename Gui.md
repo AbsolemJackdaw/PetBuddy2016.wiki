@@ -1,4 +1,4 @@
-#What my Buddy can do
+# What my Buddy can do
 
 In the beginning, not much. He'll follow you around, a bit lost.  
 
