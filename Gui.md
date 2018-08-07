@@ -41,16 +41,18 @@ ___Since Update 1.12.2-2.4.1.0___ you can upgrade your buddy's health !
 You can upgrade his health from 15  to 20 hearts, and a second time from 20 to 40 !  
 There's a new GUI Element to notify you of the Upgrade's he's received.  
 
-nothing  
+nothing (30 half hearts)  
 ![](https://i.imgur.com/tMVHVG0.png)  
 
-Using one regular Health potion  
+Using one regular Health potion (40 half hearts)  
 ![](https://i.imgur.com/m0eyJPC.png)  
 ![](https://i.imgur.com/V9Rlt17.png)  
 
-Using a Lingering Health potion  
+Using a Lingering Health potion (80 half hearts)  
 ![](https://i.imgur.com/jMcwZx0.png)  
 ![](https://i.imgur.com/dagM1MR.png)  
+
+Both potions need to be used in succession to activate the buddy's permanent health boost   
 
 ### Carry him around !
 With __a saddle__ in hand, right click your pet, and carry it arround on your head wherever you go !  
