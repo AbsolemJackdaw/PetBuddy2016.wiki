@@ -37,6 +37,21 @@ If your buddy happens to die, fear not. He'll be back !
 It takes a buddy from ___5 to 15 minutes___ tops to respawn at your feet.  
 Be carefull of your pal, he'll need you as much as you need him !  
 
+___Since Update 1.12.2-2.4.1.0___ you can upgrade your buddy's health !
+You can upgrade his health from 15  to 20 hearts, and a second time from 20 to 40 !  
+There's a new GUI Element to notify you of the Upgrade's he's received.  
+
+nothing  
+![](https://i.imgur.com/tMVHVG0.png)  
+
+Using one regular Health potion  
+![](https://i.imgur.com/m0eyJPC.png)  
+![](https://i.imgur.com/V9Rlt17.png)  
+
+Using a Lingering Health potion  
+![](https://i.imgur.com/jMcwZx0.png)  
+![](https://i.imgur.com/dagM1MR.png)  
+
 ### Carry him around !
 With __a saddle__ in hand, right click your pet, and carry it arround on your head wherever you go !  
 To let your buddy get off your head, sneak, and right click it again to make it come down.  
