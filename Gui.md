@@ -2,7 +2,7 @@
 
 In the beginning, not much. He'll follow you around, a bit lost.  
 
-Give him a ___chest___ however, and you'll find him wanting to keep some stuff for you !
+Give him a ___CHEST___ however, and you'll find him wanting to keep some stuff for you !
 
 Pet your Buddy (right click him) and see what he has got in store for you :  
 
