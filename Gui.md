@@ -3,6 +3,7 @@
 In the beginning, not much. He'll follow you around, a bit lost.  
 
 Give him a ___CHEST___ however, and you'll find him wanting to keep some stuff for you !
+1.16.5 : there's a slot in the ivnentory to put a chest in now. 
 
 Pet your Buddy (right click him) and see what he has got in store for you :  
 
