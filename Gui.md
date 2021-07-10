@@ -3,7 +3,7 @@
 In the beginning, not much. He'll follow you around, a bit lost.  
 
 Give him a ___CHEST___ however, and you'll find him wanting to keep some stuff for you !
-1.16.5 : there's a slot in the ivnentory to put a chest in now. 
+> 1.16.5 : there's a slot in the ivnentory to put a chest in now. 
 
 Pet your Buddy (right click him) and see what he has got in store for you :  
 
@@ -17,6 +17,8 @@ He can't hold a lot hough... he's but a Tiny Buddy !
 ### You could also equip him with a piece of armour, or a weapon !
 He has a tiny body, so only a helmet would fit...  
 And he wont accept anything other then swords... what a picky buddy you got !  
+> 1.16.5 : Your pet buddy can now carry any item that has a a damage stat (swords, axes, ...)   
+> 1.16.5 : Your pet buddy can equally put anything on it's head a player can (helmets, pumpkins, heads, ... )  
 
 ![](http://i.imgur.com/X2jEc5i.png)  
 
@@ -37,6 +39,7 @@ But not when it comes to food ! He'll eat about everything you can eat as well !
 If your buddy happens to die, fear not. He'll be back !  
 It takes a buddy from ___5 to 15 minutes___ tops to respawn at your feet.  
 Be carefull of your pal, he'll need you as much as you need him !  
+> 1.16.5 : Timer has been reduced to 1 minute. This can be changed in config.  
 
 ___Since Update 1.12.2-2.4.1.0___ you can upgrade your buddy's health !
 You can upgrade his health from 15  to 20 hearts, and a second time from 20 to 40 !  
